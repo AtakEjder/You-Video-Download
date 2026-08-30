@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Sanal Ortam (Virtual Environment) ve Gizli Değişkenler
+.venv/
+venv/
+env/
+.env
+
+# Flet, Derleme (Build) ve Paketleme Çıktıları
+build/
+dist/
+*.exe
+*.apk
+*.aab
+*.ipa
+*.spec
+
+# Projeye Özel Çıktılar (İndirilen Videolar/Müzikler)
+downloads/
+output/
+*.mp4
+*.mp3
+*.m4a
+*.webm
+*.mkv
+
+# İşletim Sistemi Dosyaları
+.DS_Store
+Thumbs.db
+
+# IDE ve Editör Yapılandırmaları (VS Code vb.)
+.vscode/
+.idea/
+*.swp
